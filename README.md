@@ -36,11 +36,3 @@ npm run format
 - Recommendations do not adapt beyond the included deterministic demo behavior.
 
 All destinations, explanations, confidence labels, rankings, and Decision Scores are mock data created solely for this prototype. They must not be treated as scientific certainty or current travel advice.
-
-## Unrelated project in this repository
-
-`iktisat-defteri/` holds a separate, self-contained browser app (a Turkish
-economics learning notebook). It shares no code with Monomundo, is not part of the
-Next.js build, and is excluded from the lint and format checks above. It is stored
-here only to keep its source alongside its owner's other work. See
-[`iktisat-defteri/README.md`](iktisat-defteri/README.md).

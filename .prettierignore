@@ -1,8 +1,0 @@
-.next
-node_modules
-coverage
-package-lock.json
-
-# Bağımsız tarayıcı projesi; kendi biçimlendirme düzenine sahip ve src/ içindeki
-# JS dosyaları tek bir IIFE'nin ayrıştırılamayan parçalarıdır.
-iktisat-defteri
