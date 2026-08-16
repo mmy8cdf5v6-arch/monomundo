@@ -7,4 +7,24 @@ export default tseslint.config(
   {
     ignores: [".next/**", "node_modules/**", "coverage/**", "next-env.d.ts"],
   },
+  {
+    files: ["public/sw.js"],
+    languageOptions: {
+      globals: {
+        caches: "readonly",
+        fetch: "readonly",
+        self: "readonly",
+        URL: "readonly",
+      },
+    },
+  },
+  {
+    files: ["scripts/**/*.mjs"],
+    languageOptions: {
+      globals: {
+        Buffer: "readonly",
+        console: "readonly",
+      },
+    },
+  },
 );

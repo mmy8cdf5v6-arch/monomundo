@@ -1,0 +1,96 @@
+.iktisat-app {
+  --ik-bg: #fbfaf6;
+  --ik-surface: #ffffff;
+  --ik-surface-2: #f3f0e9;
+  --ik-border: #e5e0d5;
+  --ik-text: #1a1917;
+  --ik-muted: #6d675c;
+  --ik-accent: #0d6d63;
+  --ik-accent-soft: #d8f1ec;
+  --ik-mikro: #0d6d63;
+  --ik-makro: #a4620d;
+  --ik-tarih: #4a4bab;
+  --ik-ok: #15803d;
+  --ik-no: #b91c1c;
+  --ik-tabbar: rgba(251, 250, 246, 0.86);
+
+  min-height: 100dvh;
+  background: var(--ik-bg);
+  color: var(--ik-text);
+  font-family:
+    -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui,
+    Roboto, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  padding-bottom: calc(74px + env(safe-area-inset-bottom));
+}
+
+@media (prefers-color-scheme: dark) {
+  .iktisat-app {
+    --ik-bg: #14150f;
+    --ik-surface: #1e201a;
+    --ik-surface-2: #262922;
+    --ik-border: #343830;
+    --ik-text: #f2f0ea;
+    --ik-muted: #a5a294;
+    --ik-accent: #4fd1c0;
+    --ik-accent-soft: #143b37;
+    --ik-mikro: #4fd1c0;
+    --ik-makro: #e0a458;
+    --ik-tarih: #a5a6f6;
+    --ik-ok: #4ade80;
+    --ik-no: #f87171;
+    --ik-tabbar: rgba(20, 21, 15, 0.86);
+  }
+}
+
+body:has(.iktisat-app) {
+  background: var(--ik-bg);
+}
+
+/* iOS'ta ana ekrana eklenince yatay kaymayı ve çift dokunma yakınlaştırmasını engeller. */
+.iktisat-app * {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.ik-card {
+  background: var(--ik-surface);
+  border: 1px solid var(--ik-border);
+  border-radius: 18px;
+}
+
+.ik-tabbar {
+  background: var(--ik-tabbar);
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  border-top: 1px solid var(--ik-border);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.ik-safe-top {
+  padding-top: calc(env(safe-area-inset-top) + 12px);
+}
+
+.ik-prose p {
+  margin: 0 0 14px;
+  line-height: 1.72;
+}
+
+.ik-press {
+  transition:
+    transform 140ms ease,
+    background-color 140ms ease;
+}
+
+.ik-press:active {
+  transform: scale(0.985);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ik-press {
+    transition: none;
+  }
+
+  .ik-press:active {
+    transform: none;
+  }
+}
