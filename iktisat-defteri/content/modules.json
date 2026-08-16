@@ -1,0 +1,22 @@
+[
+  {
+    "id": "mikro",
+    "title": "Temel İktisat",
+    "description": "Kıtlıktan piyasa başarısızlıklarına: iktisadi düşünmenin araç çantası."
+  },
+  {
+    "id": "makro",
+    "title": "Makroiktisat",
+    "description": "Büyüme, enflasyon, işsizlik, para ve maliye politikası; ekonominin bütünü."
+  },
+  {
+    "id": "uygulama",
+    "title": "Uygulamalı İktisat",
+    "description": "Oyun teorisinden iklime: araçların gerçek sorunlara uygulandığı yer."
+  },
+  {
+    "id": "tarih",
+    "title": "İktisat Tarihi",
+    "description": "Aristoteles'ten yapay zekâ tartışmasına: fikirlerin ve krizlerin tarihi."
+  }
+]
