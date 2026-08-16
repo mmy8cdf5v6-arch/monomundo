@@ -1,0 +1,32 @@
+{
+  "name": "İktisat — bilim ve tarih",
+  "short_name": "İktisat",
+  "description": "İktisadın temel kavramlarını ve düşünce tarihini öğreten çevrimdışı çalışabilen uygulama.",
+  "lang": "tr",
+  "start_url": "/iktisat",
+  "scope": "/iktisat",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#fbfaf6",
+  "theme_color": "#0d6d63",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
